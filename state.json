@@ -1,0 +1,14 @@
+{
+  "alerted": {
+    "R354": "2026-12-21T22:37:58+00:00"
+  },
+  "failures": 0,
+  "pickup": {
+    "R354": {
+      "distance_miles": 2.23,
+      "name": "Pheasant Lane",
+      "quote": "Today at Apple Pheasant Lane"
+    }
+  },
+  "schema": 1
+}
